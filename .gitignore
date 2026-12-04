@@ -1,0 +1,38 @@
+# Ignore everything by default
+*
+
+# But track these directories
+!.dsh/
+!成长档案/
+
+# Ignore specific files in .dsh except skills
+.dsh/*
+!.dsh/skills/
+
+# Ignore all other root-level files and directories
+.memsearch/
+.workbuddy/
+01_*/
+02_*/
+03_*/
+04_*/
+05_*/
+06_*/
+07_*/
+08_*/
+90_*/
+bc/
+frames/
+frames2/
+tmp/
+vidframes/
+whl/
+*.db
+*.py
+*.ps1
+*.exe
+*.gz
+*.mp4
+*.html
+*.ico
+.wbapp_*

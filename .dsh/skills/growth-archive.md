@@ -64,10 +64,16 @@
    - 检查 `成长档案/YYYY-MM-DD.md` 是否存在
    - 不存在则创建并添加标题 `# YYYY-MM-DD`
    - 追加新条目
-5. **反馈用户**：告知记了哪几条、放在哪个文件
+5. **自动同步到 Git**：
+   - 执行 `git add 成长档案/YYYY-MM-DD.md`
+   - 执行 `git commit -m "Add growth record for YYYY-MM-DD"`
+   - 执行 `git push origin master`
+6. **反馈用户**：告知记了哪几条、放在哪个文件，以及是否成功同步到 GitHub
 
 ## 注意事项
 - 不要主动触发，只在上述触发时机执行
 - 如果用户说「不要记」或「别记录」，跳过本次
 - 如果档案目录不存在，先创建 `成长档案/` 目录
-- 每次写入后告诉用户：「已记录 N 条到 成长档案/YYYY-MM-DD.md」
+- 每次写入后自动提交并推送到 GitHub（使用 danger-full-access 权限）
+- 如果 Git 推送失败，仍然告知用户记录已保存到本地文件
+- 反馈格式：「已记录 N 条到 成长档案/YYYY-MM-DD.md，并已同步到 GitHub」
